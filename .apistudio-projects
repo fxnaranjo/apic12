@@ -8,8 +8,9 @@ projects:
   OpenBanking:
     id: hZS46UBt
     description: ''
-    tags: []
-    lastUpdated: 1784067147269
+    tags:
+      - nano
+    lastUpdated: 1797347849437
   MCP-Test:
     description: MCP-Test
     tags:
@@ -36,4 +37,4 @@ projects:
     id: FbWeYFyC
     description: ''
     tags: []
-    lastUpdated: 1794348574079
+    lastUpdated: 1797347775278
